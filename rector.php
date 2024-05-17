@@ -10,5 +10,4 @@ return RectorConfig::configure()
         __DIR__ . '/sets',
         __DIR__ . '/src',
         __FILE__,
-    ])
-    ->withSets([SetList::CRAFT_CMS_40]);
+    ]);

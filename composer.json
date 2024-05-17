@@ -8,16 +8,10 @@
     "minimum-stability": "dev",
     "require": {
         "php": "^8.0",
-        "craftcms/rector": "dev-upgrade-rector"
+        "craftcms/rector": "dev-main"
     },
     "require-dev": {
         "roave/security-advisories": "dev-latest",
         "fostercommerce/ecs": "dev-main"
-    },
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "https://github.com/johnnynotsolucky/craftcms-rector"
-        }
-    ]
+    }
 }
