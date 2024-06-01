@@ -7,11 +7,11 @@
     },
     "minimum-stability": "dev",
     "require": {
-        "php": "^8.0",
-        "craftcms/rector": "dev-main"
+        "php": "^8.0"
     },
     "require-dev": {
         "roave/security-advisories": "dev-latest",
-        "fostercommerce/ecs": "dev-main"
+        "fostercommerce/ecs": "dev-main",
+        "craftcms/rector": "dev-main"
     }
 }
