@@ -15,29 +15,29 @@ use Rector\Set\ValueObject\SetList;
 
 class RectorConfig
 {
-    /**
-     * @throws InvalidConfigurationException
-     */
-    public static function configure(): RectorConfigBuilder
-    {
-        return BaseRectorConfig::configure()
-            ->withParallel()
-            ->withPhpSets()
-            ->withSets([
-                SetList::CODE_QUALITY,
-                SetList::CODING_STYLE,
-                SetList::DEAD_CODE,
-                SetList::STRICT_BOOLEANS,
-                SetList::NAMING,
-                SetList::TYPE_DECLARATION,
-                SetList::EARLY_RETURN,
-                SetList::INSTANCEOF,
-            ])
-            ->withSkip([
-                EncapsedStringsToSprintfRector::class,
-                RenameParamToMatchTypeRector::class,
-                RenameVariableToMatchNewTypeRector::class,
-                RenameVariableToMatchMethodCallReturnTypeRector::class,
-            ]);
-    }
+	/**
+	 * @throws InvalidConfigurationException
+	 */
+	public static function configure(): RectorConfigBuilder
+	{
+		return BaseRectorConfig::configure()
+			->withParallel()
+			->withPhpSets()
+			->withSets([
+				SetList::CODE_QUALITY,
+				SetList::CODING_STYLE,
+				SetList::DEAD_CODE,
+				SetList::STRICT_BOOLEANS,
+				SetList::NAMING,
+				SetList::TYPE_DECLARATION,
+				SetList::EARLY_RETURN,
+				SetList::INSTANCEOF,
+			])
+			->withSkip([
+				EncapsedStringsToSprintfRector::class,
+				RenameParamToMatchTypeRector::class,
+				RenameVariableToMatchNewTypeRector::class,
+				RenameVariableToMatchMethodCallReturnTypeRector::class,
+			]);
+	}
 }
