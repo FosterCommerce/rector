@@ -7,18 +7,11 @@
     },
     "minimum-stability": "dev",
     "require": {
-        "php": "^8.0",
-        "rector/rector": "^2.0"
+        "php": "^8.2",
+        "rector/rector": "^2.3"
     },
     "require-dev": {
-        "roave/security-advisories": "dev-latest",
         "fostercommerce/ecs": "dev-main",
-        "craftcms/rector": "dev-phpstan-v2"
-    },
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "https://github.com/fostercommerce/craft-rector"
-        }
-    ]
+        "fostercommerce/craft-rector": "v2.x-dev"
+    }
 }
